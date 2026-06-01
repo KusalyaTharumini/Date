@@ -15,6 +15,7 @@ int main()
     scanf("%d", &day);
 
     printf("Output: %d-%02d-%02d\n", year, month, day);
+    printf("Nice Day!");
 
     return 0;
 }
